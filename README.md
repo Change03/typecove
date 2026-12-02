@@ -7,7 +7,7 @@ Typecove is a Chrome side panel that turns API payloads into the code you would 
 Everything runs on your machine. There is no account, no server and no telemetry; the only network request the extension can make is a licence check against Gumroad.
 
 - **Free core** — JSON or a Swagger/OpenAPI page → TypeScript `interface` / `type`, nested models, optional and union inference, `Date` and enum detection, camelCase / PascalCase, copy and `.ts` download.
-- **Pro** (one-time \$29 Personal / \$79 Team) — Zod (`z.object` + `z.infer`), TanStack Query hooks with a typed fetch client, whole-OpenAPI endpoint batches, Java records/enums and Pydantic v2 models.
+- **Pro** (one-time \$29 Personal / \$79 Team — [get it on Gumroad](https://hwmich5.gumroad.com/l/typecove)) — Zod (`z.object` + `z.infer`), TanStack Query hooks with a typed fetch client, whole-OpenAPI endpoint batches, Java records/enums and Pydantic v2 models.
 
 ## Why this one
 
@@ -63,6 +63,6 @@ npm run images    # icons + store screenshots
 
 ## Licence
 
-MIT for the source in this repository. The Gumroad packages add the compiled extension and the right to use Pro features; see `gumroad-listing.md`.
+MIT for the source in this repository. The [Gumroad package](https://hwmich5.gumroad.com/l/typecove) adds the compiled extension and the right to use Pro features; see `gumroad-listing.md` there.
 
 Support: hwmich0305@gmail.com
